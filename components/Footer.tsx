@@ -14,8 +14,7 @@ export default function Footer() {
             Zaina Treats &amp; Bakery
           </p>
           <p className="mt-3 max-w-xs text-sm text-muted-foreground">
-            Handcrafted cakes, cookies, and pastries, baked fresh every
-            morning.
+            Handcrafted cakes, cookies, and pastries, baked fresh every morning.
           </p>
         </div>
         <div>
@@ -40,9 +39,7 @@ export default function Footer() {
             Contact
           </p>
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
-            <li>123 Sweet Lane, Sugar City, ST 12345</li>
-            <li>hello@zainatreats.com</li>
-            <li>(555) 123-4567</li>
+            <li>083 964 2411</li>
           </ul>
         </div>
       </div>
