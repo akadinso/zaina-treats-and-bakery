@@ -43,12 +43,9 @@ export const visitInfo = [
     title: "Hours",
     lines: ["Monday – Saturday: 7:00 AM – 6:00 PM", "Sunday: Closed"],
   },
-  {
-    title: "Find us",
-    lines: ["123 Sweet Lane", "Sugar City, ST 12345"],
-  },
+
   {
     title: "Contact",
-    lines: ["hello@zainatreats.com", "083 964 2411"],
+    lines: ["083 964 2411"],
   },
 ];
