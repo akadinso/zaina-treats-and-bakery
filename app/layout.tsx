@@ -54,7 +54,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           alt={"Zaina Treats & Bakery Background"}
           width={1920}
           height={800}
-          className="w-full h-full fixed object-cover -z-10"
+          className="fixed inset-0 -z-10 h-full w-full object-cover"
         />
         <main className="flex-1">
           <MaxWidthWrapper className="max-w-6xl">{children}</MaxWidthWrapper>
