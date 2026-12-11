@@ -66,7 +66,7 @@ export default function Visit() {
             Stop by for a fresh batch, or reach out to plan a custom order.
           </p>
         </div>
-        <div className="mt-12 grid gap-8 sm:grid-cols-3">
+        <div className="mt-12 grid gap-8 sm:grid-cols-2">
           {visitInfo.map((item, index) => {
             const Icon = infoIcons[index];
             return (
