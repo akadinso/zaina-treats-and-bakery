@@ -19,7 +19,7 @@ export default function ProductCard({ product }: { product: Product }) {
             {product.name}
           </h3>
           <span className="text-sm font-semibold text-muted-foreground">
-            ${product.price.toFixed(2)}
+            R{product.price.toFixed(2)}
           </span>
         </div>
         <p className="mt-2 text-sm text-muted-foreground">

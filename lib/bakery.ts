@@ -9,7 +9,7 @@ export const products: Product[] = [
   {
     name: "Vanilla Cakes",
     description: "Buttery and lightly sweet, baked in small batches.",
-    price: 6,
+    price: 7,
     image: "/plaincakes.jpeg",
   },
   {
@@ -19,15 +19,15 @@ export const products: Product[] = [
     image: "/choccakes.jpeg",
   },
   {
-    name: "Bakery Treats",
+    name: "Donuts",
     description: "A rotating selection of sweet treats, made fresh daily.",
-    price: 5,
+    price: 55,
     image: "/image-pops.jpeg",
   },
   {
-    name: "Fresh Pastries",
+    name: "Cinammon Pops",
     description: "Croissants, muffins, and hand-folded pastries.",
-    price: 4.5,
+    price: 25,
     image: "/popd.jpeg",
   },
 ];
