@@ -7,7 +7,7 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    name: "Plain Cakes",
+    name: "Vanilla Cakes",
     description: "Buttery and lightly sweet, baked in small batches.",
     price: 6,
     image: "/plaincakes.jpeg",
@@ -49,6 +49,6 @@ export const visitInfo = [
   },
   {
     title: "Contact",
-    lines: ["hello@zainatreats.com", "(555) 123-4567"],
+    lines: ["hello@zainatreats.com", "083 964 2411"],
   },
 ];

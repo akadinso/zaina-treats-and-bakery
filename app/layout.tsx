@@ -3,7 +3,6 @@ import { Geist, Geist_Mono, DM_Sans, Source_Sans_3 } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import Header from "@/components/Header";
-import Image from "next/image";
 import Footer from "@/components/Footer";
 import MaxWidthWrapper from "@/components/MaxWidthWrapper";
 
@@ -49,15 +48,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <Header />
-        <Image
-          src={"/bg.png"}
-          alt={"Zaina Treats & Bakery Background"}
-          width={1920}
-          height={800}
-          className="fixed inset-0 -z-10 h-full w-full object-cover"
-        />
         <main className="flex-1">
-          <MaxWidthWrapper className="max-w-6xl">{children}</MaxWidthWrapper>
+          <MaxWidthWrapper>{children}</MaxWidthWrapper>
         </main>
         <Footer />
       </body>

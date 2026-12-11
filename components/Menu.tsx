@@ -3,13 +3,13 @@ import ProductCard from "./ProductCard";
 
 export default function Menu() {
   return (
-    <section id="menu" className="scroll-mt-24 py-16 sm:py-24">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mx-auto max-w-2xl text-center">
+    <section id="menu" className="scroll-mt-24 bg-muted-foreground py-16 sm:py-24">
+      <div className="mx-auto max-w-full px-4 sm:px-6">
+        <div className="mx-auto max-w-full text-center">
           <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             Our Menu
           </h2>
-          <p className="mt-3 text-muted-foreground">
+          <p className="mt-3 text-muted">
             A selection of freshly baked favorites, made in small batches
             every morning.
           </p>

@@ -1,4 +1,5 @@
 import { visitInfo } from "@/lib/bakery";
+import Image from "next/image";
 
 function ClockIcon() {
   return (
@@ -90,6 +91,30 @@ export default function Visit() {
             );
           })}
         </div>
+        <div className="mt-12 flex flex-2 justify-between flex-col md:flex-row">
+          <div className="flex flex-col justify-center md:text-start md:ml-5 text-center py-5 md:py-8 ">
+            <h1 className="text-2xl font-bold text-foreground">
+              Making your experience special
+            </h1>
+            <p className="text-muted-foreground">
+              Scan the QR code to fill out our form and place your order.
+            </p>
+          </div>
+          <Image
+            src="/Zaina's Form-qr.png"
+            alt="Visit Zaina Treats & Bakery"
+            width={450}
+            height={450}
+            className="rounded-2xl md:w-1/3 h-auto border border-border bg-card p-8"
+          />
+        </div>
+        <iframe
+          src="https://whatsform.com/rwgx6l"
+          width="100%"
+          height="600"
+          frameBorder="0"
+          className="rounded-2xl border border-border mt-10 bg-card p-8 w-full"
+        ></iframe>
       </div>
     </section>
   );

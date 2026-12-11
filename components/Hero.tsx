@@ -3,6 +3,13 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <section id="home" className="scroll-mt-24 py-16 sm:py-24">
+      <Image
+        src="/bg.png"
+        alt="Zaina Treats & Bakery Background"
+        width={1920}
+        height={800}
+        className="absolute inset-0 lg:block sm:hidden -z-10 h-full w-full object-cover"
+      />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto grid items-center gap-12 lg:grid-cols-2">
           <div className="bakery-fade-up">
