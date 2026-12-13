@@ -8,7 +8,7 @@ export default function Hero() {
         alt="Zaina Treats & Bakery Background"
         width={1920}
         height={800}
-        className="absolute inset-0 lg:block sm:hidden -z-10 h-full w-full object-cover"
+        className="absolute inset-0 lg:block sm:hidden -z-10 w-full h-full object-cover"
       />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto grid items-center gap-12 lg:grid-cols-2">
@@ -17,7 +17,7 @@ export default function Hero() {
               Freshly baked daily
             </span>
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-              Zaina Treats &amp; Bakery
+              Zaina's Treats &amp; Bakery
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
               Handcrafted cakes, cookies, and pastries — baked fresh every
@@ -43,9 +43,9 @@ export default function Hero() {
               src="/image-pops.jpeg"
               alt="Bakery treats"
               width={675}
-              height={1200}
+              height={450}
               loading="eager"
-              className="h-auto w-full max-w-sm mx-auto rounded-2xl shadow-xl"
+              className="h-auto w-3/4 mx-auto rounded-2xl shadow-xl"
               sizes="(max-width: 1024px) 100vw, 33vw"
             />
           </div>
