@@ -3,21 +3,21 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <section id="home" className="scroll-mt-24 py-16 sm:py-24">
-      <Image
-        src="/bg.png"
-        alt="Zaina Treats & Bakery Background"
-        width={1920}
-        height={800}
-        className="absolute inset-0 lg:block sm:hidden -z-10 w-full h-full object-cover"
-      />
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <Image
+          src="/bg.png"
+          alt="Zaina Treats & Bakery Background"
+          width={1920}
+          height={800}
+          className="absolute inset-0 hidden md:block top-0 left-0 -z-10 w-full h-full object-cover"
+        />
         <div className="mx-auto grid items-center gap-12 lg:grid-cols-2">
           <div className="bakery-fade-up">
             <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-medium text-muted-foreground">
               Freshly baked daily
             </span>
             <h1 className="mt-6 text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-              Zaina's Treats &amp; Bakery
+              Zaina&apos;s Treats &amp; Bakery
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
               Handcrafted cakes, cookies, and pastries — baked fresh every
@@ -45,7 +45,7 @@ export default function Hero() {
               width={675}
               height={450}
               loading="eager"
-              className="h-auto w-3/4 mx-auto rounded-2xl shadow-xl"
+              className="h-auto aspect-auto lg:block lg:w-5/7 mx-auto object-contain rounded-2xl shadow-xl"
               sizes="(max-width: 1024px) 100vw, 33vw"
             />
           </div>

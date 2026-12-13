@@ -21,9 +21,13 @@ export default function Header() {
           href="/"
           className="text-base font-semibold tracking-tight flex gap-5 items-center text-foreground"
         >
-          <Image src="/logo.png" alt="Zaina Treats & Bakery" width={100} height={40} />
-
-          Zaina's Treats & Bakery
+          <Image
+            src="/logo.png"
+            alt="Zaina Treats & Bakery"
+            width={100}
+            height={40}
+          />
+          Zaina&apos;s Treats & Bakery
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-medium text-muted-foreground md:flex">
           {navLinks.map((link) => (
@@ -41,7 +45,7 @@ export default function Header() {
           aria-label="Toggle menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}
-          className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground transition-colors hover:text-foreground md:hidden"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-muted-foreground transition-colors hover:text-foreground md:hidden"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
